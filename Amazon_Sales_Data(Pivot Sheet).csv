@@ -1,0 +1,149 @@
+Status,Completed,
+,,
+Product,Sum of Total_Sales,
+Laptop,"$25,600",
+Refrigerator,"$22,800",
+Smartphone,"$22,000",
+Smartwatch,"$6,900",
+Washing Machine,"$6,600",
+Running Shoes,"$1,620",
+Headphones,"$1,400",
+Jeans,$840,
+T-Shirt,$560,
+Book,$210,
+Grand Total,"$88,530",
+,,
+,,
+,,
+,,
+Status,Completed,
+,,
+Customer Location,Product,Sum of Total_Sales
+Miami,Smartphone,"$5,500"
+,Refrigerator,"$4,800"
+,Washing Machine,$600
+,Running Shoes,$480
+,Smartwatch,$300
+Miami Total,,"$11,680"
+Houston,Smartphone,"$4,500"
+,Smartwatch,"$3,150"
+,Laptop,"$2,400"
+,Headphones,$900
+,Running Shoes,$540
+,T-Shirt,$80
+Houston Total,,"$11,570"
+Los Angeles,Laptop,"$6,400"
+,Refrigerator,"$3,600"
+,Smartphone,"$1,000"
+,Running Shoes,$240
+,Headphones,$100
+,Book,$30
+Los Angeles Total,,"$11,370"
+Denver,Laptop,"$6,400"
+,Refrigerator,"$2,400"
+,Smartphone,$500
+,Smartwatch,$450
+,Headphones,$300
+,T-Shirt,$200
+,Running Shoes,$120
+Denver Total,,"$10,370"
+Seattle,Refrigerator,"$3,600"
+,Washing Machine,"$3,000"
+,Smartphone,"$2,000"
+,Smartwatch,$750
+,Book,$75
+Seattle Total,,"$9,425"
+Dallas,Refrigerator,"$4,800"
+,Smartphone,"$1,500"
+,Washing Machine,$600
+,Jeans,$440
+,Smartwatch,$300
+,T-Shirt,$80
+Dallas Total,,"$7,720"
+Boston,Refrigerator,"$3,600"
+,Smartphone,"$2,500"
+,Smartwatch,"$1,050"
+,T-Shirt,$160
+,Jeans,$120
+,Book,$45
+Boston Total,,"$7,475"
+Chicago,Smartphone,"$4,500"
+,Laptop,"$2,400"
+,Running Shoes,$240
+,Headphones,$100
+,Jeans,$80
+Chicago Total,,"$7,320"
+San Francisco,Laptop,"$5,600"
+,Smartwatch,$450
+,Book,$60
+San Francisco Total,,"$6,110"
+New York,Laptop,"$2,400"
+,Washing Machine,"$2,400"
+,Smartwatch,$450
+,Jeans,$200
+,T-Shirt,$40
+New York Total,,"$5,490"
+Grand Total,,"$88,530"
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+Status,Completed,
+,,
+Product,Average of Total_Sales,
+Laptop,"$2,844",
+Refrigerator,"$2,533",
+Washing Machine,"$1,650",
+Smartphone,"$1,571",
+Smartwatch,$493,
+Headphones,$200,
+Running Shoes,$162,
+Jeans,$140,
+T-Shirt,$62,
+Book,$35,
+Grand Total,"$1,006",
