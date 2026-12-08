@@ -41,4 +41,7 @@ Report & Findings
 * Recommendations: I recommend putting the focus on Home Appliances as its performance averages out to be the highest, while still investing in tech, specifically laptops due to their performance in sales being the highest. Regionally, Miami, Houston, and Los Angeles should be our main targets for promotions as they’re most likely to buy in. For New York, San Francisco, and Chicago, we need to look into and see if there are any opportunities we could be potentially missing for improvement in our regional sales performance.
 
 ## Repository Navigation
-*  
+* `Amazon_Sales_Data.csv` : The dataset used in this project.
+* `Amazon_Sales_Data(Pivot Sheet).csv` : The pivot tables created in Excel.
+* `Amazon_Data_Exploration_For_Black_Friday.sql` : Shows the SQL queries used for exploration and analysis.
+* `Amazon_Sales_Performance_and_Black_Friday_Analysis_Dashboard.png` : The visualization created in order to show the projects findings.
