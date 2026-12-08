@@ -2,7 +2,7 @@
 Finding what products are the best and should recieve black friday promotions.
 
 Click the dashboard to be taken to Tableau Public :
-[![Dashboard Preview](Satisfation_Dashboard.png)]([https://public.tableau.com/app/profile/tyler.thomas5384/viz/PatientSatisfactionAnalysis_17961470377290/SatisfactionAnalysis?publish=yes](https://public.tableau.com/app/profile/tyler.thomas5384/viz/AmazonSalesPerformanceBlackFridayAnalysis/AmazonSalesPerformanceBlackFridayAnalysis?publish=yes))
+[![Dashboard Preview](Amazon Sales Performance and Black Friday Analysis Dashboard.png]([https://public.tableau.com/app/profile/tyler.thomas5384/viz/PatientSatisfactionAnalysis_17961470377290/SatisfactionAnalysis?publish=yes](https://public.tableau.com/app/profile/tyler.thomas5384/viz/AmazonSalesPerformanceBlackFridayAnalysis/AmazonSalesPerformanceBlackFridayAnalysis?publish=yes))
 
 ## Overview
   In this project I use the data given from an Amazon sales data set in order to find the products that sell the most and reccommend the top 3 the best promotions for black friday.
